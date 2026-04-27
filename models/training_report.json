@@ -1,0 +1,221 @@
+{
+  "features": [
+    "age",
+    "bmi",
+    "glucose",
+    "blood_pressure",
+    "activity_level",
+    "diet_quality",
+    "sleep_hours",
+    "fatigue",
+    "smoking"
+  ],
+  "metabolic": {
+    "model_path": "E:\\un_hackathon\\kenko-model\\models\\metabolic_model.joblib",
+    "metrics": {
+      "risk_head": "metabolic",
+      "selected_model": "random_forest",
+      "calibration": "sigmoid",
+      "samples": 10768,
+      "positive_rate": 0.4375,
+      "accuracy": 0.6499535747446611,
+      "precision": 0.6323943661971831,
+      "recall": 0.47664543524416136,
+      "f1": 0.5435835351089588,
+      "roc_auc": 0.6786378080483209,
+      "brier": 0.22169817545355128
+    },
+    "model_selection": {
+      "logistic_regression": {
+        "cv_roc_auc_mean": 0.653800917997259,
+        "cv_roc_auc_std": 0.0017683126460733595
+      },
+      "random_forest": {
+        "cv_roc_auc_mean": 0.6667445190332218,
+        "cv_roc_auc_std": 0.0007220683920224914
+      },
+      "hist_gradient_boosting": {
+        "cv_roc_auc_mean": 0.6553796502072536,
+        "cv_roc_auc_std": 0.005123930781767864
+      }
+    },
+    "feature_profile": {
+      "age": {
+        "median": 65.0,
+        "q05": 25.0,
+        "q95": 85.0,
+        "std": 18.79182408953092
+      },
+      "bmi": {
+        "median": 28.0,
+        "q05": 24.5,
+        "q95": 29.5,
+        "std": 2.643649773102893
+      },
+      "glucose": {
+        "median": 122.0,
+        "q05": 96.0,
+        "q95": 320.0,
+        "std": 85.37616174846357
+      },
+      "blood_pressure": {
+        "median": 138.25,
+        "q05": 80.0,
+        "q95": 145.75,
+        "std": 17.75463328146332
+      },
+      "activity_level": {
+        "median": 0.82,
+        "q05": 0.5499999999999999,
+        "q95": 0.94,
+        "std": 0.13054781447470049
+      },
+      "diet_quality": {
+        "median": 0.4,
+        "q05": 0.2,
+        "q95": 0.65,
+        "std": 0.20306496208466945
+      },
+      "sleep_hours": {
+        "median": 7.5,
+        "q05": 6.65935,
+        "q95": 7.5,
+        "std": 0.3180028928029663
+      },
+      "fatigue": {
+        "median": 0.0,
+        "q05": 0.0,
+        "q95": 1.0,
+        "std": 0.499366212271926
+      },
+      "smoking": {
+        "median": 0.0,
+        "q05": 0.0,
+        "q95": 1.0,
+        "std": 0.49071068473460205
+      }
+    },
+    "reliability_diagnostics": {
+      "dominant_single_feature": "activity_level",
+      "dominant_single_feature_auc": 0.6226744883487993,
+      "low_variance_features": [],
+      "suspicious_performance": false,
+      "caveat_message": "",
+      "univariate_auc": {
+        "age": 0.533264490418923,
+        "bmi": 0.5539495888612417,
+        "glucose": 0.5376569059651839,
+        "blood_pressure": 0.5411235132791933,
+        "activity_level": 0.6226744883487993,
+        "diet_quality": 0.5284936561240353,
+        "sleep_hours": 0.5983731918878488,
+        "fatigue": 0.6094483360456615,
+        "smoking": 0.5368758697139083
+      }
+    }
+  },
+  "cardio": {
+    "model_path": "E:\\un_hackathon\\kenko-model\\models\\cardio_model.joblib",
+    "metrics": {
+      "risk_head": "cardio",
+      "selected_model": "random_forest",
+      "calibration": "sigmoid",
+      "samples": 602,
+      "positive_rate": 0.4335548172757475,
+      "accuracy": 0.6776859504132231,
+      "precision": 0.6511627906976745,
+      "recall": 0.5384615384615384,
+      "f1": 0.5894736842105263,
+      "roc_auc": 0.7615663322185062,
+      "brier": 0.19549321044043352
+    },
+    "model_selection": {
+      "logistic_regression": {
+        "cv_roc_auc_mean": 0.643884237455666,
+        "cv_roc_auc_std": 0.01968035173450663
+      },
+      "random_forest": {
+        "cv_roc_auc_mean": 0.7817017546520653,
+        "cv_roc_auc_std": 0.009138519590926465
+      },
+      "hist_gradient_boosting": {
+        "cv_roc_auc_mean": 0.7456746853330705,
+        "cv_roc_auc_std": 0.00523177331376388
+      }
+    },
+    "feature_profile": {
+      "age": {
+        "median": 58.0,
+        "q05": 41.0,
+        "q95": 76.94999999999993,
+        "std": 11.039670086662197
+      },
+      "bmi": {
+        "median": 28.0,
+        "q05": 25.0,
+        "q95": 31.0,
+        "std": 1.9916411856056673
+      },
+      "glucose": {
+        "median": 102.0,
+        "q05": 100.0,
+        "q95": 148.0,
+        "std": 19.578565812922996
+      },
+      "blood_pressure": {
+        "median": 124.0,
+        "q05": 110.0,
+        "q95": 152.0,
+        "std": 14.654970181265663
+      },
+      "activity_level": {
+        "median": 0.65,
+        "q05": 0.3571428571428571,
+        "q95": 0.89,
+        "std": 0.17589289240312297
+      },
+      "diet_quality": {
+        "median": 0.6,
+        "q05": 0.2,
+        "q95": 0.8,
+        "std": 0.17525611691287876
+      },
+      "sleep_hours": {
+        "median": 7.300000000000001,
+        "q05": 6.3,
+        "q95": 7.432,
+        "std": 0.4213135479463726
+      },
+      "fatigue": {
+        "median": 1.0,
+        "q05": 0.0,
+        "q95": 1.0,
+        "std": 0.49641099960730123
+      },
+      "smoking": {
+        "median": 0.0,
+        "q05": 0.0,
+        "q95": 1.0,
+        "std": 0.4627520595948616
+      }
+    },
+    "reliability_diagnostics": {
+      "dominant_single_feature": "sleep_hours",
+      "dominant_single_feature_auc": 0.6413804339277087,
+      "low_variance_features": [],
+      "suspicious_performance": false,
+      "caveat_message": "",
+      "univariate_auc": {
+        "age": 0.5379209222368289,
+        "bmi": 0.5324266019482927,
+        "glucose": 0.5998809002146043,
+        "blood_pressure": 0.5241851215154887,
+        "activity_level": 0.6110774036246784,
+        "diet_quality": 0.5220446961270099,
+        "sleep_hours": 0.6413804339277087,
+        "fatigue": 0.6288805743755688,
+        "smoking": 0.5577465421736834
+      }
+    }
+  }
+}

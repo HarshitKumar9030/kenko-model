@@ -1,0 +1,33 @@
+{
+  "unified_features": [
+    "age",
+    "bmi",
+    "glucose",
+    "blood_pressure",
+    "activity_level",
+    "diet_quality",
+    "sleep_hours",
+    "fatigue",
+    "smoking"
+  ],
+  "raw_datasets": {
+    "diabetes": "diabetes",
+    "diabetes130us": "diabetes130us",
+    "heart": "heart-disease",
+    "heart_failure": "heart_failure_clinical_records"
+  },
+  "source_counts": {
+    "metabolic": {
+      "diabetes130us": 10000,
+      "diabetes": 768
+    },
+    "cardio": {
+      "heart": 303,
+      "heart_failure": 299
+    }
+  },
+  "datasets": {
+    "metabolic": "metabolic_dataset.csv",
+    "cardio": "cardio_dataset.csv"
+  }
+}
